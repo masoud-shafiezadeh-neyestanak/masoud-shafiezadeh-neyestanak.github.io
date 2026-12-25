@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://masoud-shafiezadeh-neyestanak.github.io/sitemap.xml
